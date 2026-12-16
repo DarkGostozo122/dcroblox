@@ -1,0 +1,22 @@
+{
+  "auto_enabled": true,
+  "scheduled_at": null,
+  "pending": {
+    "1569164373014876222": {
+      "user_id": 642837612851101697,
+      "review_channel_id": 1567294273601142865,
+      "review_message_id": 1569164374700982273,
+      "status": "approved",
+      "submitted_at": "2026-11-08T22:39:00.886468-03:00",
+      "result": "Aprovado por heroff_"
+    },
+    "1569165313994395658": {
+      "user_id": 642837612851101697,
+      "review_channel_id": 1567294273601142865,
+      "review_message_id": 1569165315370131467,
+      "status": "approved",
+      "submitted_at": "2026-11-08T22:42:45.465343-03:00",
+      "result": "Aprovado automaticamente."
+    }
+  }
+}
